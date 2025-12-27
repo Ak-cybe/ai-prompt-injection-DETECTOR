@@ -1,0 +1,2 @@
+# This directory stores detection logs
+# Logs contain hashed prompts (not raw content) for PII safety
